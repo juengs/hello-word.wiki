@@ -17,6 +17,7 @@ Gist 粘贴数据的工具。（保持了一定的数据，可以用于嵌入其
     pull拉(主动请求) push推(服务器推送)
 
 git pull会将本地库更新至远程库的最新状态
+git fetch只会将本地库所关联的远程库的commit id更新至最新
 ![pull](http://img.blog.csdn.net/20150104153019820?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvYTE5ODgxMDI5/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center)
 ***
 

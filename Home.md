@@ -20,6 +20,20 @@ git pull会将本地库更新至远程库的最新状态
 git fetch只会将本地库所关联的远程库的commit id更新至最新
 ![pull](http://img.blog.csdn.net/20150104153019820?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvYTE5ODgxMDI5/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center)
 ***
+git 以 commit 为基础，不以文件或目录为基础，即使你修改了两个不同路径的文件，后一次修改也依赖于前一次。
+
+所以在每次 push 之前必须 pull.
+***
+* 建立分支 一个d盘文件分支(d) 一个e盘文件分支(e) 一个原有的master分支
+* 先pull master分支
+* merge d into master
+* merge e into master
+* push
+* commit
+***
+merge 融入 origin 根源
+***
+
 
 ![](http://www.yangzhiping.com/images/tech/gollum/github_wiki.png)
 

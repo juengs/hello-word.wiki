@@ -15,6 +15,11 @@ Gist 粘贴数据的工具。（保持了一定的数据，可以用于嵌入其
 \> [https://github.com/juengs/hello-word.wiki.git]  not
 
 ![](http://www.yangzhiping.com/images/tech/gollum/github_wiki.png)
+下面的内容可无视，用GitHub在线编辑功能就足够了。下载用GitHub Desktop足够。
+***
+（问题：无法clone）
+***
+
 ## 关键步骤
   gollum. 
 打开命令提示符，git clone下相应维基的git地址，请格外注意，地址是在你的个人博客的git地址之前加上wiki：

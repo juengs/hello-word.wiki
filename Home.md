@@ -9,7 +9,7 @@ Gist 粘贴数据的工具。（保持了一定的数据，可以用于嵌入其
 
 [GitHub](https://github.com/juengs/hello-word.git)
 > https://github.com/juengs/hello-word.git
-
+> https://github.com/juengs/hello-word/wiki
 \> [https://github.com/juengs/hello-word.wiki.git]  not
 
 ![](http://www.yangzhiping.com/images/tech/gollum/github_wiki.png)
@@ -18,7 +18,7 @@ Gist 粘贴数据的工具。（保持了一定的数据，可以用于嵌入其
 打开命令提示符，git clone下相应维基的git地址，请格外注意，地址是在你的个人博客的git地址之前加上wiki：
 
     `cd ~/dev/learn
-    git clone git@github.com:https://github.com/juengs/hello-word.wiki.git wiki`
+    git clone git@github.com:https://github.com/juengs/hello-word/wiki wiki`
 
 clone成功之后，进入wiki相应目录，上述Git Clone的网址也可以在开通Wiki之后的Git Access栏目查看。
 

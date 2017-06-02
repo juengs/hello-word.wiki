@@ -22,49 +22,51 @@ clone成功之后，进入wiki相应目录，上述Git Clone的网址也可以�
 
     `cd wiki`
 新建Gemfile文件，内容如下：
+
     `source "http://rubygems.org"
     gem 'redcarpet'
-    gem "grit", '~> 2.5.0', git: 'https://github.com/gitlabhq/grit.git', ref:   
-            '42297cdcee16284d2e4eff23d41377f52fc28b9d'
+    gem "grit", '~> 2.5.0', git: 'https://github.com/gitlabhq/grit.git', ref:     '42297cdcee16284d2e4eff23d41377f52fc28b9d'
     gem 'gollum',git: 'https://github.com/gollum/gollum.git'`
 
 运行：
-`bundle install `
+    `bundle install `
 
 即已安装成功gollum等。然后运行：
-`gollum`
+     `gollum`
 就可以在本地启动成功维基。打开网址：http://0.0.0.0:4567/，如下图所示：
 ![](http://www.yangzhiping.com/images/tech/gollum/gollum.png)
 
 ##云端备份
 
 现在，可以在wiki目录下面，像任何一个git库操作一样，正常提交本地对维基内容的修改。一切将自动保存在你的Github上的个人博客网站的wiki目录下面。如：
-`cd ~/dev/learn/wiki
-git add .
-git commit -am"维基的一些变更“
-git push`
+
+     `cd ~/dev/learn/wiki
+     git add .
+     git commit -am"维基的一些变更“
+     git push`
 
 ##配置随机启动
 安装pow之后，即可配置随机启动。在根目录下创建config.ru文件，填入以下内容：
-`#!/usr/bin/ruby
-require 'rubygems'
-require 'gollum/app'
+
+    `#!/usr/bin/ruby
+    require 'rubygems'
+    require 'gollum/app'
  
-gollum_path = '/Users/ouyang/dev/github/ouyang/wiki'
+    gollum_path = '/Users/ouyang/dev/github/ouyang/wiki'
  
-disable :run
+    disable :run
  
-configure :development, :staging, :production do
- set :raise_errors, true
- set :show_exceptions, true
- set :dump_errors, true
- set :clean_trace, true
-end
+    configure :development, :staging, :production do
+     set :raise_errors, true
+     set :show_exceptions, true
+     set :dump_errors, true
+     set :clean_trace, true
+    end
  
-$path = gollum_path
-Precious::App.set(:gollum_path, gollum_path)
-Precious::App.set(:wiki_options, {})
-run Precious::App`
+    $path = gollum_path
+    Precious::App.set(:gollum_path, gollum_path)
+    Precious::App.set(:wiki_options, {})
+    run Precious::App`
 
 请记住，将gollum_path 改为你的wiki所在目录。更多配置参见：gist5693143
 

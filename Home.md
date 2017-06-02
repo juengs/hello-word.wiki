@@ -13,17 +13,20 @@ https://github.com/juengs/hello-word.wiki.git
   gollum. 
 打开命令提示符，git clone下相应维基的git地址，请格外注意，地址是在你的个人博客的git地址之前加上wiki：
 
-    `    cd ~/dev/learn
-git clone git@github.com:https://github.com/juengs/hello-word.wiki.git wiki`
+    `cd ~/dev/learn
+    git clone git@github.com:https://github.com/juengs/hello-word.wiki.git wiki`
+***
+
 
 clone成功之后，进入wiki相应目录，上述Git Clone的网址也可以在开通Wiki之后的Git Access栏目查看。
 
-`cd wiki`
+    `cd wiki`
 新建Gemfile文件，内容如下：
-`source "http://rubygems.org"
-gem 'redcarpet'
-gem "grit", '~> 2.5.0', git: 'https://github.com/gitlabhq/grit.git', ref: '42297cdcee16284d2e4eff23d41377f52fc28b9d'
-gem 'gollum',git: 'https://github.com/gollum/gollum.git'`
+    `source "http://rubygems.org"
+    gem 'redcarpet'
+    gem "grit", '~> 2.5.0', git: 'https://github.com/gitlabhq/grit.git', ref:   
+            '42297cdcee16284d2e4eff23d41377f52fc28b9d'
+    gem 'gollum',git: 'https://github.com/gollum/gollum.git'`
 
 运行：
 `bundle install `

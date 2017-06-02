@@ -38,7 +38,9 @@ hyphens 连字符 -
 reference link参考链接    [[]]
 ### Emphasis 重点:
 一般用/double asterisks/ (*)/double asterisks/  (_)来表示斜体与加粗.
-__bold__  加粗:**My double emphasis text** *bold* *bold*
+
+__TEST__  加粗:**TEST** *TEST* -TEST-
+
 italics 斜体
 treated 处理过的
 ### blockquotes 引用；

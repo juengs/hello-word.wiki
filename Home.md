@@ -12,6 +12,7 @@ https://github.com/juengs/hello-word.wiki.git
 ## 关键步骤
   gollum. 
 打开命令提示符，git clone下相应维基的git地址，请格外注意，地址是在你的个人博客的git地址之前加上wiki：
+
 `cd ~/dev/learn
 git clone git@github.com:https://github.com/juengs/hello-word.wiki.git wiki`
 

@@ -15,8 +15,6 @@ https://github.com/juengs/hello-word.wiki.git
 
     `cd ~/dev/learn
     git clone git@github.com:https://github.com/juengs/hello-word.wiki.git wiki`
-***
-
 
 clone成功之后，进入wiki相应目录，上述Git Clone的网址也可以在开通Wiki之后的Git Access栏目查看。
 
@@ -25,7 +23,7 @@ clone成功之后，进入wiki相应目录，上述Git Clone的网址也可以�
 
     `source "http://rubygems.org"
     gem 'redcarpet'
-    gem "grit", '~> 2.5.0', git: 'https://github.com/gitlabhq/grit.git', ref:     '42297cdcee16284d2e4eff23d41377f52fc28b9d'
+    gem "grit", '~> 2.5.0', git: 'https://github.com/gitlabhq/grit.git', ref:'42297cdcee16284d2e4eff23d41377f52fc28b9d'
     gem 'gollum',git: 'https://github.com/gollum/gollum.git'`
 
 运行：
@@ -33,7 +31,8 @@ clone成功之后，进入wiki相应目录，上述Git Clone的网址也可以�
 
 即已安装成功gollum等。然后运行：
      `gollum`
-就可以在本地启动成功维基。打开网址：http://0.0.0.0:4567/，如下图所示：
+就可以在本地启动成功维基。打开网址：[GitHub](http://0.0.0.0:4567/)，如下图所示：
+
 ![](http://www.yangzhiping.com/images/tech/gollum/gollum.png)
 
 ##云端备份

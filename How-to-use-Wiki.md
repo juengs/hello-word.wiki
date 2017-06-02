@@ -1,23 +1,23 @@
-# Sidebar
-annotation 注释
-issues（特别重要或大众关注的） 问题;email. 
-assignee 代理人. 
-milestones 里程碑.
- mentions提及/cc.
-official 公务员;
-in sight:视野观察.
-pulse graphs:脉动 图.
+# 操作
+ annotation 注释
+1. 1. issues（特别重要或大众关注的） 问题;email. 
+1. 1. assignee 代理人. 
+1. 1. milestones 里程碑.
+1. 1. mentions提及/cc. 
+1. 1. official 公务员;
+1. 1. in sight:视野观察.
+1. 1. pulse graphs:脉动 图.
 
-## editor 编辑器
-AsciiDoc
-Areole
-MarkDown
-MediaWiki
-Org-mode
-Pod
-RDoc
-Textile
-reStucturedText
+* ## editor 编辑器
+* AsciiDoc
+* Areole
+* MarkDown
+* MediaWiki
+* Org-mode
+* Pod
+* RDoc
+* Textile
+* reStucturedText
 
 ### element元素
 Block 块:  Line breaks换行 Paragraph段落 Blockquotes引用 lists列表 code Blocks代码块 Horizontal水平规则

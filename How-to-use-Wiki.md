@@ -37,11 +37,12 @@ horizontal rules 水平的 规则 --- * _
 hyphens 连字符 -
 reference link参考链接    [[]]
 ### Emphasis 重点:
-一般用/double asterisks/ (*)/double asterisks/  (_)来表示:斜体与加粗.
+一般用/double asterisks/ (*)/double underscores/  (_)来表示:斜体与加粗.
 
 __TEST__  **TEST** *TEST* -TEST- -TEST *TEST
 
 italics 斜体
+bold明显的 strong强的
 treated 处理过的
 
 ### blockquotes 引用；

@@ -6,12 +6,11 @@ Pull 推送。
 Gist 粘贴数据的工具。（保持了一定的数据，可以用于嵌入其他网页代码）
 
 # 开通Wiki
-Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal 
-***
+
 [GitHub](https://github.com/juengs/hello-word.git)
 > https://github.com/juengs/hello-word.git
 
-\> [https://github.com/juengs/hello-word.wiki.git]
+\> [https://github.com/juengs/hello-word.wiki.git]  not
 
 ![](http://www.yangzhiping.com/images/tech/gollum/github_wiki.png)
 ## 关键步骤

@@ -9,7 +9,9 @@ Gist 粘贴数据的工具。（保持了一定的数据，可以用于嵌入其
 
 [GitHub](https://github.com/juengs/hello-word.git)
 > https://github.com/juengs/hello-word.git
-> https://github.com/juengs/hello-word/wiki
+
+[[https://github.com/juengs/hello-word/wiki]]
+
 \> [https://github.com/juengs/hello-word.wiki.git]  not
 
 ![](http://www.yangzhiping.com/images/tech/gollum/github_wiki.png)

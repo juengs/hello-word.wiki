@@ -6,9 +6,11 @@ Pull 推送。
 Gist 粘贴数据的工具。（保持了一定的数据，可以用于嵌入其他网页代码）
 
 # 开通Wiki
-[https://github.com/juengs/hello-word.git]
+Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal 
+***
+> https://github.com/juengs/hello-word.git
 
-[https://github.com/juengs/hello-word.wiki.git]
+> [https://github.com/juengs/hello-word.wiki.git]
 ![](http://www.yangzhiping.com/images/tech/gollum/github_wiki.png)
 ## 关键步骤
   gollum. 
@@ -32,7 +34,7 @@ clone成功之后，进入wiki相应目录，上述Git Clone的网址也可以�
 
 即已安装成功gollum等。然后运行：
      `gollum`
-就可以在本地启动成功维基。打开网址：[GitHub][http://0.0.0.0:4567/]，如下图所示：
+就可以在本地启动成功维基。打开网址：[GitHub]'http://0.0.0.0:4567/'，如下图所示：
 
 ![](http://www.yangzhiping.com/images/tech/gollum/gollum.png)
 

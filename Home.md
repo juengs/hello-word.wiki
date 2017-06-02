@@ -1,5 +1,6 @@
 Welcome to the hello-word wiki!
 # 开通Wiki
+https://github.com/juengs/hello-word.git
 ![](http://www.yangzhiping.com/images/tech/gollum/github_wiki.png)
 ## 关键步骤
   gollum. 

@@ -11,7 +11,7 @@
 * ## editor 编辑器
 * AsciiDoc
 * Areole
-* MarkDown > ytbhhws
+* MarkDown  >ytbhhws@gmail.com
 * MediaWiki
 * Org-mode
 * Pod
@@ -51,7 +51,7 @@ treated 处理过的
 * square brackets 方括号；[]. 表示链接引用.（可点击）Outreach外联
 * 缩进4个空格或制表符           表示段落
 * unordered lists. *，+或—    表示无序列表
-*  >                         表示创建引用电子邮件
+* ( >)                         表示创建引用电子邮件
 * wrap 围绕； <> .            表示链接.
 
 ignore 忽视；

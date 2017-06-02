@@ -13,7 +13,9 @@ Gist 粘贴数据的工具。（保持了一定的数据，可以用于嵌入其
 [[https://github.com/juengs/hello-word/wiki]]
 
 下面的内容可无视，用GitHub在线编辑功能就足够了。下载用GitHub Desktop(仓库，分枝，同步，提交，评论)足够。
+
     pull拉(主动请求) push推(服务器推送)
+
 git pull会将本地库更新至远程库的最新状态
 ![pull](http://img.blog.csdn.net/20150104153019820?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvYTE5ODgxMDI5/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center)
 ***

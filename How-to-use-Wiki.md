@@ -36,7 +36,8 @@ underscores 下划线  _
 horizontal rules 水平的 规则 --- * _
 hyphens 连字符 -
 reference link参考链接    [[]]
-### Emphasis 重点:一般用 (*)(_) 来表示<*斜体>。 **加粗 __bold
+### Emphasis 重点:
+一般用 (*)(_) 来表示<*斜体>。 **加粗 __bold
 italics 斜体
 treated 处理过的
 ### blockquotes 引用；

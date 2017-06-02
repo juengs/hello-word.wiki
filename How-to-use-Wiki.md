@@ -42,8 +42,8 @@
 
 __TEST__  **TEST** *TEST* -TEST- -TEST *TEST
 
-Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal 
-***Horizontal Horizontal Horizontal
+增加水平线Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal Horizontal  Horizontal Horizontal Horizontal 
+***
 italics 斜体
 bold明显的 strong强的
 treated 处理过的

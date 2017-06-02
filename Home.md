@@ -1,17 +1,67 @@
 Welcome to the hello-word wiki!
-# 开通Wiki
-https://github.com/juengs/hello-word.git
-![](http://www.yangzhiping.com/images/tech/gollum/github_wiki.png)
-## 关键步骤
-  gollum. 
-打开命令提示符，git clone下相应维基的git地址，请格外注意，地址是在你的个人博客的git地址之前加上wiki：
-`cd ~/dev/learn
-git clone git@github.com:ouyangzhiping/ouyangzhiping.github.com.wiki.git wiki`
-
-
-
 # Readme Github
 issues（特别重要或大众关注的） 类似于email的问题跟踪系统;
 Wiki 知识文库。
 Pull 推送。
 Gist 粘贴数据的工具。（保持了一定的数据，可以用于嵌入其他网页代码）
+
+# 开通Wiki
+https://github.com/juengs/hello-word.git
+https://github.com/juengs/hello-word.wiki.git
+![](http://www.yangzhiping.com/images/tech/gollum/github_wiki.png)
+## 关键步骤
+  gollum. 
+打开命令提示符，git clone下相应维基的git地址，请格外注意，地址是在你的个人博客的git地址之前加上wiki：
+`cd ~/dev/learn
+git clone git@github.com:https://github.com/juengs/hello-word.wiki.git wiki`
+
+clone成功之后，进入wiki相应目录，上述Git Clone的网址也可以在开通Wiki之后的Git Access栏目查看。
+
+`cd wiki`
+新建Gemfile文件，内容如下：
+`source "http://rubygems.org"
+gem 'redcarpet'
+gem "grit", '~> 2.5.0', git: 'https://github.com/gitlabhq/grit.git', ref: '42297cdcee16284d2e4eff23d41377f52fc28b9d'
+gem 'gollum',git: 'https://github.com/gollum/gollum.git'`
+
+运行：
+`bundle install `
+
+即已安装成功gollum等。然后运行：
+`gollum`
+就可以在本地启动成功维基。打开网址：http://0.0.0.0:4567/，如下图所示：
+![](http://www.yangzhiping.com/images/tech/gollum/gollum.png)
+
+##云端备份
+
+现在，可以在wiki目录下面，像任何一个git库操作一样，正常提交本地对维基内容的修改。一切将自动保存在你的Github上的个人博客网站的wiki目录下面。如：
+`cd ~/dev/learn/wiki
+git add .
+git commit -am"维基的一些变更“
+git push`
+
+##配置随机启动
+安装pow之后，即可配置随机启动。在根目录下创建config.ru文件，填入以下内容：
+`#!/usr/bin/ruby
+require 'rubygems'
+require 'gollum/app'
+ 
+gollum_path = '/Users/ouyang/dev/github/ouyang/wiki'
+ 
+disable :run
+ 
+configure :development, :staging, :production do
+ set :raise_errors, true
+ set :show_exceptions, true
+ set :dump_errors, true
+ set :clean_trace, true
+end
+ 
+$path = gollum_path
+Precious::App.set(:gollum_path, gollum_path)
+Precious::App.set(:wiki_options, {})
+run Precious::App`
+
+请记住，将gollum_path 改为你的wiki所在目录。更多配置参见：gist5693143
+
+然后使用pow链接到该wiki目录。就可以使用类似于wiki.dev网址打开维基。

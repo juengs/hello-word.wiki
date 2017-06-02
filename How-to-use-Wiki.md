@@ -37,12 +37,13 @@ horizontal rules 水平的 规则 --- * _
 hyphens 连字符 -
 reference link参考链接    [[]]
 ### Emphasis 重点:
-一般用/double asterisks/ (*)/double asterisks/  (_)来表示斜体与加粗.
+一般用/double asterisks/ (*)/double asterisks/  (_)来表示:斜体与加粗.
 
-__TEST__  加粗:**TEST** *TEST* -TEST-
+__TEST__  **TEST** *TEST* -TEST- -TEST *TEST
 
 italics 斜体
 treated 处理过的
+
 ### blockquotes 引用；
 parentheses                圆括号() 表示:inline 内联
 square brackets 方括号；[]. 表示链接引用.（可点击）Outreach外联

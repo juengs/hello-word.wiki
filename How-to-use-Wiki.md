@@ -37,8 +37,8 @@ horizontal rules 水平的 规则 --- * _
 hyphens 连字符 -
 reference link参考链接    [[]]
 ### Emphasis 重点:
-一般用 (*)(_)来表示./double asterisks/  
-__斜体__ *bold*  加粗:**My double emphasis text** 
+一般用/double asterisks/ (*)/double asterisks/  (_)来表示斜体与加粗.
+__bold__  加粗:**My double emphasis text** *bold* *bold*
 italics 斜体
 treated 处理过的
 ### blockquotes 引用；

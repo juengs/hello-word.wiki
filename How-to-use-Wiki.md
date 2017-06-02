@@ -1,17 +1,17 @@
 # 操作
  annotation 注释
-1. 1. issues（特别重要或大众关注的） 问题;email. 
-1. 1. assignee 代理人. 
-1. 1. milestones 里程碑.
-1. 1. mentions提及/cc. 
-1. 1. official 公务员;
-1. 1. in sight:视野观察.
-1. 1. pulse graphs:脉动 图.
+1. issues（特别重要或大众关注的） 问题;email. 
+1. assignee 代理人. 
+1. milestones 里程碑.
+1. mentions提及/cc. 
+1. official 公务员;
+1. in sight:视野观察.
+1. pulse graphs:脉动 图.
 
 * ## editor 编辑器
 * AsciiDoc
 * Areole
-* MarkDown
+* MarkDown > ytbhhws
 * MediaWiki
 * Org-mode
 * Pod
